@@ -4,6 +4,8 @@
 #include <atomic> //se volglio, come alternativa ai lock
 #include <mutex>
 
+//RICONTROLO SIA SE E' TUTTO GIUSTO, SIA SE E' GIUSTO COFRONTNANDO COI 2 ES PRECEDENTI
+
 //https://www.w3schools.com/cpp/cpp_files.asp
 
 float EuroSterlina(void) {
